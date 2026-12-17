@@ -2,7 +2,7 @@
   "so_version": "",
   "so_url": "https://github.com/jakekim1777-arch/Onlineloader/releases/download/Loader/libAkAudioVisiual.so",
   "so_sha256": "",
-  "maintenance": true,
+  "maintenance": false,
   "maintenance_msg": "Server is currently under maintenance. Please try again later.",
   "notice": ""
 }
