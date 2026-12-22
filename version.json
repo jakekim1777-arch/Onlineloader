@@ -1,8 +1,23 @@
 {
-  "so_version": "",
-  "so_url": "https://github.com/jakekim1777-arch/Onlineloader/releases/download/Loader/libAkAudioVisiual.so",
-  "so_sha256": "",
+  "so_url": "https://catalogue-phone-fisher-priority.trycloudflare.com/dl/libAkAudioVisiual.so",
+  "so_enc_url": "https://catalogue-phone-fisher-priority.trycloudflare.com/dl/payload.enc",
+  "so_version": "4.7.0-r2",
+  "so_sha256": "382cf0e98eda268b6778f790cd44f378b1c63bed8ffde102be963d0bc2d39ce5",
+  "so_enc_sha256": "f0d86a1bfc2d719434414b8a3143758bb341e95c7b770930872003c1e12a204d",
+  "so_size": 9375592,
+  "so_enc_size": 9375612,
+  "apk_version_code": 21735,
+  "apk_version": "4.7.0",
+  "apk_url": "",
+  "apk_sha256": "",
+  "force_apk_update": false,
   "maintenance": false,
-  "maintenance_msg": "Server is currently under maintenance. Please try again later.",
-  "notice": ""
+  "maintenance_msg": "VPS Connected Test",
+  "notice": "",
+  "remote_config": {
+    "game_version": "4.7.0",
+    "sig_bypass_level": 3,
+    "enable_encrypted_payload": true
+  },
+  "server_time": "2026-12-22T11:50:35.484Z"
 }
