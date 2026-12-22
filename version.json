@@ -1,17 +1,24 @@
 {
-  "so_url": "https://github.com/jakekim1777-arch/Onlineloader/releases/download/Loader/libAkAudioVisiual.so",
-  "so_enc_url": "https://github.com/jakekim1777-arch/Onlineloader/releases/download/Loader/payload.enc",
+  "api_url": "https://daisy-marvel-motion-kids.trycloudflare.com",
+  "so_url": "https://daisy-marvel-motion-kids.trycloudflare.com/dl/libAkAudioVisiual.so",
+  "so_enc_url": "https://daisy-marvel-motion-kids.trycloudflare.com/dl/payload.enc",
   "so_version": "4.7.0-r4",
-  "so_sha256": "a727e85d95515040d56a32af0da321a14bd794291c9759f6932be707cdd8f1a5",
-  "so_enc_sha256": "45669e8c0b864b3a8389afbadef03d091a0305d37fed2ccabb12d266c3a71343",
-  "so_size": 9381832,
-  "so_enc_size": 9381852,
+  "so_sha256": "4c5e1c0fe374fd47c55a55b2b4ec189372a7ef59c81baf5e132ce8d1c3bd1344",
+  "so_enc_sha256": "150ef0543b78daf7a5c918ccd875cf8b4d5b550ddf394c41b243627f7deb1341",
+  "so_size": 9385080,
+  "so_enc_size": 9385100,
   "apk_version_code": 21735,
   "apk_version": "4.7.0",
   "apk_url": "",
   "apk_sha256": "",
   "force_apk_update": false,
   "maintenance": false,
-  "maintenance_msg": "Server is currently under maintenance. Please try again later.",
-  "notice": ""
+  "maintenance_msg": "VPS Connected Test",
+  "notice": "",
+  "remote_config": {
+    "game_version": "4.7.0",
+    "sig_bypass_level": 3,
+    "enable_encrypted_payload": true
+  },
+  "server_time": "2026-12-22T13:09:05.625Z"
 }
